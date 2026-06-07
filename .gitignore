@@ -1,0 +1,11 @@
+# Chặn các file tạm và cache của Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Chặn file khóa bí mật cá nhân
+*.pem
+
+# Chặn các file log hệ thống
+*.log
